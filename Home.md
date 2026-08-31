@@ -11,9 +11,9 @@
   <a href="https://github.com/chackco/noob_piano_pub/releases">
     <img src="https://img.shields.io/github/downloads/chackco/noob_piano_pub/total?label=Downloads&style=for-the-badge&color=4CAF50" alt="Total Downloads">
   </a>
-  <a href="https://github.com/chackco/noob_piano_pub/blob/main/LICENSE">
-    <img src="https://img.shields.io/github/license/chackco/noob_piano_pub?label=License&style=for-the-badge&color=FF9800" alt="License">
-  </a>
+<a href="https://github.com/chackco/noob_piano_pub/blob/main/LICENSE">
+  <img src="https://img.shields.io/badge/License-Free%20for%20Non--Commercial%20Use-FF9800?style=for-the-badge" alt="License: Free for Non-Commercial Use">
+</a>
   <a href="https://github.com/chackco/noob_piano_pub/stargazers">
     <img src="https://img.shields.io/github/stars/chackco/noob_piano_pub?label=Stars&style=for-the-badge&color=FFD700" alt="GitHub Stars">
   </a>
