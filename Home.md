@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/chackco/noob_piano_pub/main/assets/banner.png" alt="NooB Piano Banner" width="100%">
+  <img src="https://repository-images.githubusercontent.com/1347526041/4e855e21-3b0d-4e8f-9fa9-eb7486832ee6" alt="NooB Piano Banner" width="100%">
 </p>
 
 <h1 align="center">🎹 NooB Piano — The Super Fun Piano Adventure! 🐰✨</h1>
